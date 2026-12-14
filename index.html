@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#092e2c">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="愿你们还有很多顿能慢慢吃完的晚饭。">
+<meta property="og:title" content="见字如面 · 一封信">
+<meta property="og:description" content="有些话，想陪你们慢慢说。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>见字如面 · 一封信</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' rx='11' fill='%2309302d'/%3E%3Cpath fill='none' stroke='%23f7d697' stroke-width='2' d='M7 11h26v18H7zM7 11l13 11 13-11'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body,button,h1,h2,h3,p,figure,blockquote{margin:0}
+:root{--paper:#fbf6eb;--ink:#163c36;--sand:#f9d394;--dim:#aa5036;--serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","Noto Serif SC","SimSun",serif;--kai:"Kaiti SC","STKaiti","KaiTi",var(--serif);--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;--body:clamp(19px,1.44vw,23px)}
+html{background:var(--paper);color:var(--ink);scroll-padding-top:63px}
+body{font-family:var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,a{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid #d88f49;outline-offset:5px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+[hidden]{display:none!important}
+.artboard{position:relative;height:100vh;height:100svh;min-height:630px;isolation:isolate;overflow:hidden;background:#072c29;color:var(--paper);display:flex;align-items:center}
+.paint{position:absolute;inset:0 0 0 27%;z-index:-3;overflow:hidden}
+.paint img{width:100%;height:100%;object-fit:cover;object-position:42% center;display:block}
+.artboard:before,.artboard:after{content:"";z-index:-2;position:absolute;inset:0;pointer-events:none}
+.artboard:before{background:linear-gradient(90deg,#072925 0%,#082c29 26.9%,rgba(7,40,37,.91) 31%,rgba(7,42,38,.60) 40%,rgba(6,35,32,.19) 54%,transparent 70%),linear-gradient(180deg,rgba(4,25,22,.45),transparent 18%,transparent 77%,rgba(5,26,23,.56))}
+.artboard:after{background:radial-gradient(ellipse 45% 72% at 14% 60%,rgba(83,119,90,.16),transparent 90%);z-index:-1}
+.fleck{position:absolute;pointer-events:none;inset:0;opacity:.058;z-index:-1;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")}
+#topbar{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:env(safe-area-inset-top) 5.5% 0;height:calc(94px + env(safe-area-inset-top));color:#fff6de;transition:height .4s,background-color .4s,color .35s}
+.mark,.controls,.primary,.chip,.back,.footact{display:flex;align-items:center}
+.mark{gap:12px;font-size:19px;font-weight:600;letter-spacing:.23em;white-space:nowrap}
+.mark svg{width:38px;height:42px;color:var(--sand);stroke-width:1.4}
+.controls{gap:17px;font:14px var(--sans);letter-spacing:.08em}
+.chip{min-height:44px;justify-content:center;gap:8px;letter-spacing:.12em}
+.chip svg{width:20px;height:20px}
+#font{font-family:var(--serif);font-size:20px;height:42px;min-width:36px;letter-spacing:0;gap:2px}
+#font sup{font:15px var(--sans)}
+.sep{width:1px;height:14px;background:currentColor;opacity:.4}
+#topbar.reading{color:var(--ink);background:rgba(251,246,235,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);height:calc(65px + env(safe-area-inset-top));box-shadow:0 1px #9c764b30}
+#topbar.reading .mark svg{color:var(--dim)}
+#progress{position:absolute;bottom:-1px;height:2px;left:0;width:100%;transform:scaleX(0);transform-origin:left;background:#ba7048}
+.heading{padding-left:8.1%;margin-top:32px;animation:rise .95s ease-out both}
+@keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+.over{display:flex;align-items:center;color:var(--sand);font:16px var(--kai);letter-spacing:.32em;gap:13px}
+.over:before{content:"";width:43px;height:1px;background:currentColor;opacity:.7}
+.over svg{width:16px;height:16px;stroke-width:1.2}
+h1{font-weight:500;font-size:clamp(45px,5.18vw,94px);line-height:1.46;letter-spacing:.055em;margin:17px 0 22px;color:#fff5dd;text-shadow:0 2px 16px #0a282639}
+h1 i{font:normal .63em var(--kai);color:var(--sand);margin:0 .14em}
+.motto{font:clamp(21px,1.8vw,32px)/1.9 var(--kai);letter-spacing:.08em;color:#f6e8c8}
+.primary{border-radius:999px;gap:23px;padding:0 25px;height:54px;letter-spacing:.16em;background:#f8e9cb;color:#10342e;font:600 16px var(--serif);margin-top:47px;transition:transform .3s,background .3s;box-shadow:0 7px 40px #041c2230}
+.primary svg{width:20px;height:20px;transition:transform .3s}
+.primary:hover{transform:translateY(-2px);background:#fff5dc}.primary:hover svg{transform:translateY(3px)}
+.salute{position:absolute;left:8.1%;bottom:44px;color:#d4c9aa;display:flex;align-items:center;gap:12px;letter-spacing:.13em;font:15px var(--kai)}
+.salute:before{content:"";width:20px;height:1px;background:currentColor}
+.shine{position:absolute;top:32%;left:50%;width:38%;aspect-ratio:1;transform:translate(-50%,-4%);background:radial-gradient(ellipse at 50% 25%,#ffa03d68,transparent 52%);mix-blend-mode:screen;animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{0%{opacity:.22}100%{opacity:.8}}
+.glint{position:absolute;display:block;width:3px;height:3px;border-radius:50%;background:#ffe3a5;box-shadow:0 0 6px 1px #ffc56d;animation:pulse 4s infinite alternate ease-in-out}
+@keyframes pulse{0%,20%{opacity:0}95%,100%{opacity:.98}}
+#problem{font:16px/1.9 var(--sans);max-width:20em;margin-top:25px;color:#f7e8cb}
+main{position:relative;overflow:hidden;isolation:isolate}
+main .fleck{opacity:.036;mix-blend-mode:multiply}
+section{position:relative;width:min(39em,86%);font-size:var(--body);margin:0 auto;padding:clamp(72px,9vw,135px) 0 12px}
+section+section:before{position:absolute;content:"";top:calc(clamp(72px,9vw,135px)*.5);left:20%;width:60%;height:1px;background:linear-gradient(90deg,transparent,#c9ae84,transparent)}
+.kicker{display:flex;align-items:center;justify-content:center;gap:14px;font:italic 20px Georgia,serif;color:#975039}
+.kicker:before,.kicker:after{content:"";height:1px;width:31px;background:#c9ae84}
+h2{font-size:1.82em;letter-spacing:.08em;line-height:1.55;text-align:center;font-weight:600;margin:15px 0 1.25em;text-wrap:balance}
+p{font-size:1em;line-height:2.06;letter-spacing:.037em;margin:0 0 1.1em;text-align:justify;line-break:strict;text-wrap:pretty}
+h3{font-size:1.1em;line-height:1.65;margin:1.7em 0 .6em;color:var(--dim);font-weight:600;letter-spacing:.04em}
+.salutation{font-weight:bold;font-size:1.08em}
+blockquote{font:1.13em/1.93 var(--kai);color:#235a50;margin:1.6em 0 .4em;position:relative;padding:0 8px 0 1.25em;letter-spacing:.05em;border-left:2px solid #cd9663}
+.from{text-align:right;font:1.08em/1.8 var(--kai);margin-top:1.1em;color:var(--dim)}
+.wish{font-size:1.16em;font-weight:bold;margin-top:2.2em;text-align:left}
+.sig{display:block;margin:50px auto 0;width:86px;color:#af7449;stroke-width:1}
+footer{background:#0b302c;position:relative;overflow:hidden;margin-top:90px;isolation:isolate;color:#f9e6c2;text-align:center;padding:95px 18px 88px}
+footer:before{content:"";position:absolute;inset:0;background:linear-gradient(#062623b8,#062623d9),url(supper.webp) center 57%/cover;z-index:-1}
+footer p{font:clamp(20px,2vw,30px)/1.85 var(--kai);text-align:center;text-wrap:balance;margin-bottom:32px}
+.footact{justify-content:center;gap:30px;font:15px var(--sans)}
+.footact button{border-bottom:1px solid #debf85aa;padding:10px 0}
+#toast{position:fixed;bottom:36px;z-index:12;background:#153e38;color:#fff5dc;border:1px solid #e6d2ad50;font:15px var(--sans);padding:12px 23px;border-radius:28px;left:50%;transform:translateX(-50%);white-space:nowrap}
+dialog{color:var(--ink);width:min(440px,92vw);padding:25px 30px 34px;background:var(--paper);border:1px solid #ddcca9;border-radius:5px;box-shadow:0 16px 70px #04252450;max-height:85vh}
+dialog::backdrop{background:#021917b0;backdrop-filter:blur(4px)}
+.menuhead{display:flex;align-items:center;justify-content:space-between;color:var(--dim);font:16px var(--sans);letter-spacing:.25em;margin-bottom:14px}
+.menuhead button{width:40px;height:40px;display:grid;place-items:center;color:var(--ink)}
+.menuhead svg{width:24px}
+#list button{width:100%;display:flex;align-items:baseline;gap:20px;text-align:left;font-size:18px;padding:18px 0;border-top:1px solid #d6c8ad}
+#list i{color:#9f5d3a;font:italic 16px Georgia,serif}
+#list button:hover,#list button.active{color:var(--dim)}
+html.large{--body:clamp(22px,1.64vw,25px)}
+@media(min-width:1700px){.artboard{max-height:1200px}}
+@media(max-aspect-ratio:11/10),(max-width:760px){
+.artboard{align-items:flex-end;min-height:680px;background:#082c28}
+.paint{inset:0 0 auto;height:61%}
+.paint img{object-position:55% 49%}
+.artboard:before{background:linear-gradient(180deg,#031f208a 0%,transparent 13%,transparent 42%,#082c283d 50%,#082c28 61%,#082c28)}
+.artboard:after{background:radial-gradient(ellipse at center bottom,#28504660,transparent 52%)}
+.heading{padding:0 12px;width:100%;margin:0;display:flex;align-items:center;flex-direction:column;height:44%;justify-content:center;padding-bottom:2vh;text-align:center}
+.salute{display:none}.over{font-size:14px;gap:10px}.over:before,.over:after{width:30px;content:"";height:1px;background:currentColor;opacity:.6}.over svg{display:none}
+h1{font-size:clamp(35px,min(11.3vw,6.4svh),62px);margin:8px 0 10px;letter-spacing:.05em}
+.motto{font-size:clamp(18px,2.6svh,23px);line-height:1.64}
+.primary{margin-top:clamp(17px,3.3svh,32px);height:49px;gap:15px;font-size:15px}
+html{scroll-padding-top:56px}#topbar{height:calc(72px + env(safe-area-inset-top));padding-left:5.5%;padding-right:5.5%;text-shadow:0 1px 5px #072924}
+#topbar.reading{height:calc(57px + env(safe-area-inset-top));text-shadow:none}
+.mark{font-size:17px;gap:8px}.mark svg{width:30px}.controls{gap:11px;font-size:13px}
+#font{font-size:18px}.chip svg{width:18px}
+}
+@media(max-width:620px){
+:root{--body:17.5px}html.large{--body:20px}
+section{width:86%;max-width:470px}p{line-height:1.98;letter-spacing:.026em}
+h2{font-size:1.4em;letter-spacing:.025em}h3{font-size:1.04em;letter-spacing:.01em}
+blockquote{font-size:1.08em;padding-left:.9em;letter-spacing:.02em}
+footer{margin-top:60px;padding:72px 24px}footer p{max-width:14em;margin:0 auto 32px}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="topbar">
+<button class="mark" aria-label="回到封面" data-top><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 16 20 5l17 11v19H3zM3 16l17 12 17-12M3 35l12-11m22 11L25 24"/><path d="M9 19V9h22v10" fill="#12372f"/><path d="M18 20c0-4 2-7 7-9m-4 3c2-1 5 0 5 1-3 1-4 0-5-1zm-2 3c-3-1-4-3-3-5 3 1 4 3 3 5z"/></svg>见字如面</button>
+<div class="controls" id="actions" hidden>
+<button class="chip" id="font" aria-label="放大正文字号" aria-pressed="false">字<sup>＋</sup></button><span class="sep"></span>
+<button class="chip" id="menu" aria-haspopup="dialog" aria-controls="toc"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h13M3 18h18"/></svg>目录</button>
+</div><div id="progress"></div>
+</header>
+<div class="artboard" id="cover">
+<div class="paint" aria-hidden="true"><img src="supper.webp" alt="" fetchpriority="high" width="1536" height="1024"><div class="shine"></div></div>
+<div class="fleck"></div>
+<div class="heading">
+<div class="over" id="over">一封信<svg viewBox="0 0 20 20"><path d="M10 1Q10 10 19 10Q10 10 10 19Q10 10 1 10Q10 10 10 1Z"/></svg></div>
+<h1 id="to">见字如面</h1>
+<div class="motto" id="motto">有些话，想陪你们慢慢说。</div>
+<button class="primary" id="open" hidden>展开这封信<svg viewBox="0 0 22 22"><path d="M11 2v17m-7-7 7 7 7-7"/></svg></button>
+<div id="problem" hidden></div>
+<noscript>请在支持 JavaScript 的浏览器中打开完整链接。</noscript>
+</div><div class="salute">一个惦记你们的朋友</div>
+</div>
+<main hidden><div class="fleck"></div></main>
+<footer hidden><p id="closing"></p><div class="footact"><button data-top>回到封面 ↑</button><button id="copy">复制完整链接</button></div></footer>
+<dialog id="toc" aria-label="信件目录"><div class="menuhead">信件目录<button aria-label="关闭目录" id="exit"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><nav id="list"></nav></dialog>
+<div role="status" id="toast" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const main=document.querySelector('main'),footer=document.querySelector('footer'),toc=$('toc');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const pass=location.hash.slice(1);
+const url=location.href;
+const mark='<svg class="sig" viewBox="0 0 90 50" aria-hidden="true"><path d="M1 24q3 21 17 21t17-21M1 24q17 7 34 0-17-6-34 0zm13-6C8 12 21 11 14 4m7 13c-5-5 6-7 2-11M0 45h37M54 24q3 21 17 21t17-21M54 24q17 7 34 0-17-6-34 0zm13-6c-6-6 7-7 0-14m7 13c-5-5 6-7 2-11M53 45h36M43 21V7m-6 7h12"/></svg>';
+let sections=[],timer;
+const show=(el,content)=>{el.textContent=content;el.hidden=false};
+function jump(target){if(toc.open){if(toc.close)toc.close();else toc.removeAttribute("open")};target.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'start'});if(target!==$('cover'))target.focus({preventScroll:true})}
+function progress(){
+ const h=$('cover').offsetHeight, y=scrollY;
+ $('topbar').classList.toggle('reading',y>h-85);
+ $('progress').style.transform='scaleX('+Math.max(0,Math.min(1,(y-h+80)/(document.documentElement.scrollHeight-innerHeight-h+80)))+')';
+}
+function build({raw:r,names:n}){
+ $('over').firstChild.nodeValue='写给';
+ $('to').replaceChildren(document.createTextNode(n[0]),Object.assign(document.createElement('i'),{textContent:'和'}),document.createTextNode(n[1]));
+ $('motto').replaceChildren(r[1].slice(0,8),document.createElement('br'),r[1].slice(8));
+ const starts=[2,10,16,22,31,42];
+ starts.slice(0,-1).forEach((id,j)=>{
+  let s=document.createElement('section');s.tabIndex=-1;s.style.outline='none';
+  let num='0'+(j+1);
+  let kicker=document.createElement('div');kicker.className='kicker';kicker.textContent=num;s.append(kicker);
+  for(let z=id;z<starts[j+1];z++){
+   let e=document.createElement(z===id?'h2':[9,15,21,30,33].includes(z)?'blockquote':[24,26,28,34,36,38].includes(z)?'h3':'p');
+   e.textContent=r[z];
+   if(z===3)e.className='salutation';
+   if(z===40)e.className='wish';
+   if(z===41)e.className='from';
+   s.append(e)
+  }
+  let btn=document.createElement('button');btn.append(Object.assign(document.createElement('i'),{textContent:num}),r[id]);
+  btn.onclick=()=>jump(s);$('list').append(btn);
+  main.append(s);sections.push(s)
+ });
+ sections[4].insertAdjacentHTML('beforeend',mark);
+ $('closing').textContent=r[1];
+ [main,footer,$('actions'),$('open')].forEach(e=>e.hidden=false);
+ $('open').onclick=()=>jump(sections[0]);
+ $('menu').onclick=()=>{
+  const ix=sections.filter(s=>s.getBoundingClientRect().top<innerHeight*.45).length-1;
+  Array.from($('list').children).forEach((b,i)=>b.classList.toggle('active',i===ix));
+  if(toc.showModal)toc.showModal();else toc.setAttribute('open','');
+ };
+ $('exit').onclick=()=>toc.close?toc.close():toc.removeAttribute('open');
+ toc.onclick=e=>{if(e.target===toc){const b=toc.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('exit').click()}};
+ $('font').onclick=()=>{
+  const item=[...main.querySelectorAll('p,blockquote,h3,h2')].find(n=>n.getBoundingClientRect().top>=75);
+  const y=item&&item.getBoundingClientRect().top;
+  const big=document.documentElement.classList.toggle('large');
+  $('font').setAttribute('aria-pressed',String(big));$('font').setAttribute('aria-label',big?'恢复正文字号':'放大正文字号');
+  $('font').querySelector('sup').textContent=big?'−':'＋';
+  if(y && y<innerHeight && scrollY>=$('cover').offsetHeight)window.scrollBy(0,item.getBoundingClientRect().top-y);
+  if(scrollY<$('cover').offsetHeight-80)msg(big?'正文字号已放大':'正文字号已恢复');
+  progress()
+ };
+ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);msg('已复制完整链接')}catch{prompt('请复制下方的完整链接',url)}};
+ addEventListener('resize',progress);progress()
+}
+function msg(t){show($('toast'),t);clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,2200)}
+document.querySelectorAll('[data-top]').forEach(b=>b.onclick=()=>jump($('cover')));
+window.addEventListener('scroll',progress,{passive:true});
+for(let j=0;j<21;j++){
+ let e=document.createElement('span');e.className='glint';e.style.cssText='left:'+(9+((j*67)%81))+'%;top:'+(4+((j*19)%56))+'%;animation-delay:-'+j*.38+'s;animation-duration:'+(2+j%5)+'s';
+ document.querySelector('.paint').append(e)
+}
+async function reveal(){
+ if(!pass){show($('problem'),'请使用朋友发来的完整链接打开这封信。');return}
+ if(!globalThis.crypto||!crypto.subtle){show($('problem'),'请用 Safari 或 Chrome 打开完整链接。');return}
+ try{
+  const packet=Uint8Array.from(atob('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'),ch=>ch.charCodeAt(0));
+  const key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pass)),{name:'AES-GCM'},false,['decrypt']);
+  const buf=await crypto.subtle.decrypt({name:'AES-GCM',iv:packet.slice(0,12)},key,packet.slice(12));
+  build(JSON.parse(new TextDecoder().decode(buf)))
+ }catch{show($('problem'),'这条链接好像不完整，请重新复制朋友发来的链接，包括 # 之后的部分。')}
+}
+reveal();
+</script>
+</body></html>
